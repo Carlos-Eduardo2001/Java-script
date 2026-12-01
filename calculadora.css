@@ -1,0 +1,39 @@
+body{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    border: border-box;
+    border: 2px solid rgb(0, 0, 0);    
+    width: fit-content;
+    align-items: center;
+}
+h1{
+    flex-direction: center;
+    width: fit-content;
+    Font-size: 50px;
+    background-color:rgb(21, 159, 238);
+    border-radius: 10px;
+    border: 2px solid rgb(223, 14, 14);
+    padding: 8px 12px;
+    color: rgb(241, 233, 233);
+}
+#n1, #n2, #resultado{
+    flex-direction: row;
+    width: 200px;
+    height: 30px;
+    background-color: rgb(83, 157, 194);
+    border-radius: 5px;
+    border: 1px solid rgb(240, 7, 7);
+    margin-bottom: 10px;
+}
+.n1{
+    font-size: 50px;
+}
+button{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(21, 159, 238);
+    border-radius: 5px;
+    border: 1px solid rgb(240, 7, 7);
+    margin-bottom: 10px;
+}

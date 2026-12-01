@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link css rel="stylesheet" href="calculadora.css">
     <title>Calculadora</title>
 </head>
 <body>
@@ -10,10 +11,13 @@
     N1: <input type="number" id="n1"><br>
     N2: <input type="number" id="n2"><br>
     Resultado: <input id="resultado"><br>
-    <button type="button" onclick="multiplicar()">*</button>
-    <button type="button">-</button>
-    <button type="button">/</button>
-    <button type="button">+</button>
+    <button type="button" onclick="multiplicar()">*</button> <!--onclick precisa ser definido no Javascript para ter os valores, precisa definir uma função, e com isso conseguimos fazer os operacionais-->
+    <button type="button" onclick="subtrair()">-</button>
+    <button type="button" onclick="divisao()">/</button>
+    <button type="button" onclick="somar()">+</button>
+    
+    
+    
     <script src="calculadora.js"></script>
 </body>
 </html>
